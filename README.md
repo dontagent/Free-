@@ -24,6 +24,23 @@ Terminalde calisan coklu saglayicili AI kodlama harness'i. Basliginda ASCII art 
 
 ## Kurulum
 
+### npx ile (Node.js varsa en pratik)
+
+```bash
+npx free-harness
+```
+
+veya global kurup `free` komutuyla:
+
+```bash
+npm install -g free-harness
+free
+```
+
+Not: npm paket adlarinda `!` karakteri yasak oldugu icin paket adi `free-harness`; komutlar `free` ve `free-harness`. `npx free-harness` ilk calistirmada Python venv'i `~/.free_harness/venv` altina hazirlar ve bagimliliklari kurar; sonraki acilislar aninda baslar. Bagimliliklari yeniden kurmak icin `npx free-harness --refresh`.
+
+### Python ile dogrudan
+
 ```bash
 pip install -r requirements.txt
 python harness.py
