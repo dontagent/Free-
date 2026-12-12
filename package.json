@@ -1,0 +1,38 @@
+{
+  "name": "free-harness",
+  "version": "1.0.0",
+  "description": "Free!!! — terminalde calisan, 6 saglayiciyi destekleyen AI kodlama harness'i (npx free-harness)",
+  "bin": {
+    "free": "cli.js",
+    "free-harness": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "harness.py",
+    "free/",
+    "requirements.txt",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "cli",
+    "harness",
+    "coding-agent",
+    "openai",
+    "anthropic",
+    "gemini",
+    "deepseek",
+    "groq",
+    "openrouter"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dontagent/Free-.git"
+  }
+}
