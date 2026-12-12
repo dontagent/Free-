@@ -3,3 +3,9 @@
 
 # Ada Library Information
 *.ali
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
